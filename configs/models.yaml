@@ -1,0 +1,10 @@
+seed: 42
+test_size: 0.25
+n_bootstrap: 200
+models:
+  - random
+  - propensity
+  - s_learner
+  - t_learner
+  - x_learner
+  - transformed_outcome

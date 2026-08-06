@@ -1,0 +1,7 @@
+dataset: synthetic_retail
+seed: 42
+sample_size: 5000
+cutoff: "2020-02-01"
+data_dir: data
+results_dir: results
+kaggle_dataset: arashnic/uplift-modeling

@@ -1,0 +1,4 @@
+rfm_windows_days: [7, 30, 90]
+include_demographics: true
+include_basket: true
+include_loyalty: true
